@@ -105,6 +105,14 @@ section{padding:52px 0 8px}
 .card .when{margin:0 18px 10px;font-weight:700}
 .card ul{margin:0;padding:0 18px 0 36px;font-size:.96rem}
 .card li{margin-bottom:5px}
+/* school colors: --sc main, --sa accent */
+.card.vt{--sc:#861f41;--sa:#e87722}
+.card.jmu{--sc:#450084;--sa:#cbb677}
+.card.lwu{--sc:#041e42;--sa:#898d8d}
+.card.school{border-color:var(--sc);box-shadow:0 2px 0 var(--sc)}
+.card.school .tag{background:var(--sc);color:#fff;border-bottom:4px solid var(--sa)}
+.card.school h3{color:var(--sc)}
+.card.school li::marker{color:var(--sc)}
 .note{
   margin-top:20px;background:var(--fern-2);border-left:6px solid var(--fern);
   padding:12px 16px;border-radius:0 10px 10px 0;font-size:.97rem;
@@ -332,7 +340,7 @@ tr:last-child td{border-bottom:0}
   </div>
   <p class="sub">The school's own deadline and requirements for each site. Early Action is non-binding at VT and JMU. Longwood is the backup school, and Xavier is in. George Mason was dropped on Oct 22.</p>
   <div class="cards">
-    <article class="card">
+    <article class="card school vt">
       <div class="tag">Site 1</div>
       <h3>Virginia Tech</h3>
       <p class="when">Submitted Oct 4, 2026. Official deadline was Nov 15.</p>
@@ -344,7 +352,7 @@ tr:last-child td{border-bottom:0}
         <li>Fee $60</li>
       </ul>
     </article>
-    <article class="card">
+    <article class="card school jmu">
       <div class="tag">Site 2</div>
       <h3>James Madison</h3>
       <p class="when">Submitted Oct 28, 2026 (Early Action). Deadline was Nov 1.</p>
@@ -357,7 +365,7 @@ tr:last-child td{border-bottom:0}
         <li>Fee $70</li>
       </ul>
     </article>
-    <article class="card">
+    <article class="card school lwu">
       <div class="tag">Site 3 (backup)</div>
       <h3>Longwood <span class="badge b-done">Admitted</span></h3>
       <p class="when">Admitted for Fall 2027. Decision received December 2026. The safety net school.</p>
